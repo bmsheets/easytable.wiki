@@ -1,19 +1,19 @@
 Sample State
 
-{
-  entities: {
-    restaurants: {
-      1: {
-      }
-    }
-  }
+`{`
+  `entities: {`
+    `restaurants: {`
+      `1: {`
+      `}`
+    `}`
+  `}`
 
-  ui: {
-  }
-  session: {
-  }
-  errors: {
-  }
+  `ui: {`
+  `}`
+  `session: {`
+  `}`
+  `errors: {`
+  `}`
 
 
-}
+`}`
