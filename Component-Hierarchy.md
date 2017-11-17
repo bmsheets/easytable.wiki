@@ -12,7 +12,7 @@
 
 ## Locations
 * LocationPage
-    *NeighborhoodPage
+    * NeighborhoodPage
 
 ## Restaurants
 * RestaurantSearch
@@ -20,6 +20,6 @@
 
 ## Reservations
 * ReservationFormContainer
-    *ReservationForm
+    * ReservationForm
 
 
