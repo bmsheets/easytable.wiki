@@ -1,1 +1,7 @@
-Routes
+#Routes
+
+##HTML
+
+##API Endpoints
+
+##Frontend Routes
