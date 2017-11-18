@@ -8,9 +8,10 @@
     * `Footer`
 
 
-## Session Form
-* SessionFormContainer
-    * SessionForm
+## Session
+* `SessionFormContainer` and `SessionForm`
+    * Route: `/#/login`, `/#/signup `
+    * State: `errors.login`
 
 ## Locations
 * LocationPage
