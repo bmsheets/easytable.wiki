@@ -1,10 +1,12 @@
 # Component Hierarchy
 
 ## General
-* App
-    * NavBar
-    * MainPage
-    * Footer
+* `Root`
+  * `App`
+    * `NavBar`
+    * `MainPage`
+    * `Footer`
+
 
 ## Session Form
 * SessionFormContainer
