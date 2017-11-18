@@ -1,7 +1,17 @@
-#Routes
+# Routes
 
-##HTML
+## HTML
+* `GET / StatePagesController#root`
 
-##API Endpoints
+## API Endpoints
+### `users`
+* `GET /api/users`
+* `POST /api/users`
 
-##Frontend Routes
+### `session`
+* `POST /api/session`
+* `DELETE /api/session`
+
+## Frontend Routes
+* `/login`
+* `/signup`
