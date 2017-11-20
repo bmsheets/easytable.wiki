@@ -7,15 +7,16 @@
     * `MainPage`
     * `Footer`
 
+## NavBar
+
+## MainPage
+
+## Footer
 
 ## Session
 * `SessionFormContainer` and `SessionForm`
     * Route: `/#/login`, `/#/signup `
     * State: `errors.login`
-
-## Locations
-* LocationPage
-    * NeighborhoodPage
 
 ## Restaurants
 * RestaurantSearch
@@ -24,5 +25,9 @@
 ## Reservations
 * ReservationFormContainer
     * ReservationForm
+
+## Reviews
+
+
 
 
