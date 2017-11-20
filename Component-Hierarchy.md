@@ -7,22 +7,43 @@
     * `MainPage`
     * `Footer`
 
+## NavBar
+* `NavBar`
+  * `SessionFormContainer`
+
+## MainPage
+* `MainPage`
+  * `RestaurantSearchContainer`
+  * `RestaurantIndexContainer`
+  * `RestaurantShowContainer`
+  * `ReviewIndexContainer`
+
+## Footer
+* (No sub components, various links)
 
 ## Session
 * `SessionFormContainer` and `SessionForm`
     * Route: `/#/login`, `/#/signup `
     * State: `errors.login`
 
-## Locations
-* LocationPage
-    * NeighborhoodPage
-
 ## Restaurants
-* RestaurantSearch
-    * RestaurantSearchContainer
+* `RestaurantShowContainer and RestaurantShow`
+* `RestaurantSearch` and `RestaurantSearchContainer`
+* `RestaurantIndexContainer` and `RestaurantIndex`
+  * `RestaurantIndexItem`
 
 ## Reservations
-* ReservationFormContainer
+* `ReservationFormContainer` and `ReservationForm`
     * ReservationForm
+
+## Reviews
+* `ReviewFormContainer` and `ReviewForm`
+* `ReviewIndexContainer` and `ReviewIndex`
+  * `ReviewIndexItem`
+
+## Favorites
+* `FavoriteFormContainer` and `FavoriteForm`
+
+
 
 
