@@ -8,10 +8,18 @@
     * `Footer`
 
 ## NavBar
+* `NavBar`
+  * `SessionFormContainer`
 
 ## MainPage
+* `MainPage`
+  * `RestaurantSearchContainer`
+  * `RestaurantIndexContainer`
+  * `RestaurantShowContainer`
+  * `ReviewIndexContainer`
 
 ## Footer
+* (No sub components, various links)
 
 ## Session
 * `SessionFormContainer` and `SessionForm`
@@ -19,8 +27,10 @@
     * State: `errors.login`
 
 ## Restaurants
+* `RestaurantShowContainer and RestaurantShow`
 * `RestaurantSearch` and `RestaurantSearchContainer`
-* `RestaurantIndex` and `RestaurantIndexItem`
+* `RestaurantIndexContainer` and `RestaurantIndex`
+  * `RestaurantIndexItem`
 
 ## Reservations
 * `ReservationFormContainer` and `ReservationForm`
@@ -28,7 +38,8 @@
 
 ## Reviews
 * `ReviewFormContainer` and `ReviewForm`
-* `ReviewIndex` and `ReviewIndexItem`
+* `ReviewIndexContainer` and `ReviewIndex`
+  * `ReviewIndexItem`
 
 ## Favorites
 * `FavoriteFormContainer` and `FavoriteForm`
