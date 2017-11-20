@@ -23,3 +23,14 @@
 | address     | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+## `reservations`
+| column name   | data type |  details              |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| user_id       | integer   | not null, foreign key |
+| restaurant_id | integer   | not null, foreign key |
+| time          | datetime  | not null              |
+| num_guests    | integer   | not null              |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
