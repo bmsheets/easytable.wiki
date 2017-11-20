@@ -19,14 +19,19 @@
     * State: `errors.login`
 
 ## Restaurants
-* RestaurantSearch
-    * RestaurantSearchContainer
+* `RestaurantSearch` and `RestaurantSearchContainer`
+* `RestaurantIndex` and `RestaurantIndexItem`
 
 ## Reservations
-* ReservationFormContainer
+* `ReservationFormContainer` and `ReservationForm`
     * ReservationForm
 
 ## Reviews
+* `ReviewFormContainer` and `ReviewForm`
+* `ReviewIndex` and `ReviewIndexItem`
+
+## Favorites
+* `FavoriteFormContainer` and `FavoriteForm`
 
 
 
