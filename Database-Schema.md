@@ -46,3 +46,10 @@
 | ambiance      | integer   | not null              |
 | service       | integer   | not null              |
 | value         | integer   | not null              |
+
+## `favorites`
+| colunm name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| user_id       | integer   | not null, foreign key |
+| restaurant_id | integer   | not null, foreign key |
