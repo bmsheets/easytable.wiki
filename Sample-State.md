@@ -4,10 +4,10 @@
   entities: {
     restaurants: {
       1: {
-        id: 1
-        name: "Chez Panisse"
-        city: "Berkeley"
-        rating: 5
+        id: 1,
+        name: "Chez Panisse",
+        city: "Berkeley",
+        rating: 5,
         images: [a.jpg, b.jpg, c.jpg]
       }
     }
@@ -21,10 +21,9 @@
 
   session: {
     currentUser: {
-      id: 1
-      username: bob
+      id: 1,
+      username: bob,
       email: bob@mail.com
-      session_token: we93j3dlkjaf49f
     }
   }
 }
