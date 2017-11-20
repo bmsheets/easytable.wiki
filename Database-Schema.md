@@ -34,3 +34,15 @@
 | num_guests    | integer   | not null              |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
+
+## `reviews`
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| author_id     | integer   | not null, foreign key |
+| restaurant_id | integer   | not null, foreign key |
+| body          | text      | not null              |
+| food          | integer   | not null              |
+| ambiance      | integer   | not null              |
+| service       | integer   | not null              |
+| value         | integer   | not null              |
