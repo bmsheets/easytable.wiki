@@ -7,4 +7,5 @@
 * [MVP List](MVP-List)
 * [Routes](Routes)
 * [Sample State](Sample-State)
+* [Styles](Style)
 * [Wireframes](Wireframes)
