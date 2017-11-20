@@ -10,6 +10,14 @@
         rating: 5,
         images: [a.jpg, b.jpg, c.jpg]
       }
+    },
+    reservations: {
+    },
+    reviews: {
+    },
+    favorites: {
+      1: {
+      }
     }
   }
 
@@ -22,8 +30,8 @@
   session: {
     currentUser: {
       id: 1,
-      username: bob,
-      email: bob@mail.com
+      email: bob@mail.com,
+      favorites: [1, 4, 12]
     }
   }
 }
