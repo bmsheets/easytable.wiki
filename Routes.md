@@ -39,3 +39,8 @@
 ## Frontend Routes
 * `/login`
 * `/signup`
+* `/restaurants/`
+* `/restaurants/:id`
+* `/restaurants/reviews`
+* `/reviews/:id`
+* `/users/:id/reservations`
