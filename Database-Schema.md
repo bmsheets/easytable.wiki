@@ -20,7 +20,7 @@
 | state        | string    | optional              |
 | country      | string    | not null              |
 | address      | string    |                       |
-| zip_code     | integer   | not null              |
+| zip_code     | integer   |                       |
 | phone_number | string    |                       |
 | capacity     | integer   | not null              |
 | created_at   | datetime  | not null              |
