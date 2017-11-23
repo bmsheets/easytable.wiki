@@ -12,18 +12,19 @@
 | updated_at      | datetime  | not null                  |
 
 ## `restaurants`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null, indexed     |
-| city        | string    | not null, indexed     |
-| state       | string    | optional              |
-| country     | string    | not null              |
-| address     | string    | not null              |
-| phone_number| string    | not null              |
-| capacity    | integer   | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| name         | string    | not null, indexed     |
+| city         | string    | not null, indexed     |
+| state        | string    | optional              |
+| country      | string    | not null              |
+| address      | string    |                       |
+| zip_code     | integer   | not null              |
+| phone_number | string    |                       |
+| capacity     | integer   | not null              |
+| created_at   | datetime  | not null              |
+| updated_at   | datetime  | not null              |
 
 ## `reservations`
 | column name   | data type |  details              |
