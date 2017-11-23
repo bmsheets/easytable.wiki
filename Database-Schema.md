@@ -20,6 +20,7 @@
 | state       | string    | optional              |
 | country     | string    | not null              |
 | address     | string    | not null              |
+| phone_number| string    | not null              |
 | capacity    | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
