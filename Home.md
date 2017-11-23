@@ -1,6 +1,6 @@
 # Easytable Design Documents
 
-[Easytable Live](#)
+[Easytable Live](https://easytable.herokuapp.com/)
 
 * [Component Hierarchy](Component-Hierarchy)
 * [Database Schema](Database-Schema)
