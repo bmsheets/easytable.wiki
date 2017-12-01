@@ -2,7 +2,11 @@
 
 [Easytable Live](https://easytable.herokuapp.com/)
 
-![](main.png)
+![](banner.png)
+
+![](search2.png)
+
+![](reservation.png)
 
 * [Component Hierarchy](Component-Hierarchy)
 * [Database Schema](Database-Schema)
